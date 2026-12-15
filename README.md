@@ -1,31 +1,55 @@
 ### Hi, I'm Alexander 👋
 
-Demos and tools for **streaming**, **data** and **AI**: Confluent Platform and Kafka with Debezium and Flink SQL, IBM watsonx.data
-and watsonx.ai, on OpenShift or on a laptop.
+I build tools and demos for people who work with data and customers: **Bublex** for account notes, plus streaming and
+lakehouse demos with Confluent, Kafka, Flink and IBM watsonx.data.
 
-#### Streaming demos
+---
+
+<h2><img src="https://raw.githubusercontent.com/aseelert/bublex/main/docs/assets/logo.png" width="44" height="44" alt="" align="absmiddle">&nbsp;Bublex: where notes become answers</h2>
+
+**Local-first notes for people who look after customer accounts.** Write down what happened in a meeting, tie the note to the
+account, the people and the open deals, and keep track of what still has to be done. A language model on your own computer
+(Ollama) summarises notes, drafts activities and answers questions. Nothing leaves your machine unless you choose to.
+
+<a href="https://aseelert.github.io/bublex/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aseelert/bublex/main/docs/assets/screenshots/home-dark.png">
+    <img alt="Bublex home: today at a glance, quick capture and the accounts as bubbles" src="https://raw.githubusercontent.com/aseelert/bublex/main/docs/assets/screenshots/home.png">
+  </picture>
+</a>
+
+- **Notes that stay connected:** accounts, people, files, links and a lineage of related notes
+- **Activities and promises:** the commitments in a note become tasks with one click; today, overdue and quiet accounts at a glance
+- **Pipeline review:** every opportunity on one board, with a weekly walk through the stale ones
+- **AI that stays local:** summaries, rewrites and an assistant on every page, on Ollama
+- **Integrations:** an MCP server for Claude and other AI clients, e-mail and calendar import, voice notes, REST API
+
+```bash
+brew tap aseelert/bublex https://github.com/aseelert/bublex.git
+brew install bublex && bublex start        # then open http://localhost:5173
+```
+
+**[Documentation](https://aseelert.github.io/bublex/)** · [Quickstart](https://aseelert.github.io/bublex/getting-started/quickstart/) · [Repository](https://github.com/aseelert/bublex) · Apache 2.0
+
+---
+
+### Streaming
+
+Confluent Platform with change data capture and Flink SQL, on OpenShift or on a laptop, fed by an insurance data generator.
 
 | Project | What it is | Docs |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/aseelert/ibmas-confluent-openshift/main/docs/assets/logo.svg" width="28" height="28" alt="" align="absmiddle">&nbsp;[**Streaming via OpenShift**](https://github.com/aseelert/ibmas-confluent-openshift) | Confluent Platform 8.4 (KRaft) with Confluent for Kubernetes, Debezium CDC from PostgreSQL, Flink SQL with CMF, Control Center | [docs](https://aseelert.github.io/ibmas-confluent-openshift/) |
 | <img src="https://raw.githubusercontent.com/aseelert/ibmas-confluent-docker-all-in-one/main/docs/assets/logo.svg" width="28" height="28" alt="" align="absmiddle">&nbsp;[**Streaming Local**](https://github.com/aseelert/ibmas-confluent-docker-all-in-one) | The same on your laptop with Docker Compose, based on cp-all-in-one; optional Oracle | [docs](https://aseelert.github.io/ibmas-confluent-docker-all-in-one/) |
-| <img src="https://raw.githubusercontent.com/aseelert/ibmas-datagen-insurance/main/docs/assets/logo.svg" width="28" height="28" alt="" align="absmiddle">&nbsp;[**Insurance Bublex**](https://github.com/aseelert/ibmas-datagen-insurance) | Fake insurance customers and policies with planted defects for Kafka, PostgreSQL and Oracle, with live pipeline validation. Image [`aseelert/insurance-data-generator`](https://hub.docker.com/r/aseelert/insurance-data-generator) | [docs](https://aseelert.github.io/ibmas-datagen-insurance/) |
+| <img src="https://raw.githubusercontent.com/aseelert/ibmas-datagen-insurance/main/docs/assets/logo.svg" width="28" height="28" alt="" align="absmiddle">&nbsp;[**Insurance Bublex**](https://github.com/aseelert/ibmas-datagen-insurance) | Insurance test data with planted defects for Kafka, PostgreSQL and Oracle, with live pipeline validation. Image [`aseelert/insurance-data-generator`](https://hub.docker.com/r/aseelert/insurance-data-generator) | [docs](https://aseelert.github.io/ibmas-datagen-insurance/) |
 
-#### Data and AI
-
-| Project | What it is |
-|---|---|
-| [watsonx-openai-api](https://github.com/aseelert/watsonx-openai-api) | OpenAI-compatible API gateway for IBM watsonx.ai (FastAPI) |
-| [ibmas-watsonxdata-dbt](https://github.com/aseelert/ibmas-watsonxdata-dbt) | watsonx.data lakehouse demo: dbt, Apache Iceberg, Spark, Kafka and Flink, Airflow, OpenLineage |
-| [ibmas-softwarehub-metrics](https://github.com/aseelert/ibmas-softwarehub-metrics) | Air-gapped dashboard for IBM Software Hub and watsonx: license metering, entitlements, sizing |
-| [watsonx-chatwithdocs](https://github.com/aseelert/watsonx-chatwithdocs) | Chat with your documents on watsonx.ai (Streamlit, RAG) |
-
-#### Tools
+### watsonx.data
 
 | Project | What it is |
 |---|---|
-| [**Bublex**](https://github.com/aseelert/bublex) | Local-first notes for people who look after customer accounts, with a local LLM and an MCP server ([docs](https://aseelert.github.io/bublex/)) |
-| [homeassistant-smartgas-mqtt-autodiscovery](https://github.com/aseelert/homeassistant-smartgas-mqtt-autodiscovery) | Home Assistant MQTT auto-discovery for the Smartnetz Gasreader 5 |
+| [**ibmas-watsonxdata-dbt**](https://github.com/aseelert/ibmas-watsonxdata-dbt) | Lakehouse demo: dbt into Apache Iceberg on watsonx.data, then Metabase, Spark, Kafka and Flink, Airflow, OpenLineage and OpenMetadata |
+| [ibmas-watsonxdata](https://github.com/aseelert/ibmas-watsonxdata) | Install watsonx.data standalone on a Red Hat OpenShift single node cluster |
+| [ibmas-enable-masking-wxd-ikc](https://github.com/aseelert/ibmas-enable-masking-wxd-ikc) | Column masking in watsonx.data with IBM Knowledge Catalog data protection rules |
 
 #### Contribution stats
 
