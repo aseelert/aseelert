@@ -15,14 +15,17 @@ and watsonx.ai, on OpenShift or on a laptop.
 
 | Project | What it is |
 |---|---|
-| [watsonx-openai-api](https://github.com/aseelert/watsonx-openai-api) | FastAPI gateway: OpenAI-style requests to IBM watsonx.ai |
-| [ibmas-watsonxdata-dbt](https://github.com/aseelert/ibmas-watsonxdata-dbt) | watsonx.data lakehouse demo: dbt, Apache Iceberg, Spark, Kafka and Flink |
-| [chat-with-documents](https://github.com/aseelert/chat-with-documents) | Chat with your documents on watsonx.ai (Streamlit) |
+| [watsonx-openai-api](https://github.com/aseelert/watsonx-openai-api) | OpenAI-compatible API gateway for IBM watsonx.ai (FastAPI) |
+| [ibmas-watsonxdata-dbt](https://github.com/aseelert/ibmas-watsonxdata-dbt) | watsonx.data lakehouse demo: dbt, Apache Iceberg, Spark, Kafka and Flink, Airflow, OpenLineage |
+| [ibmas-softwarehub-metrics](https://github.com/aseelert/ibmas-softwarehub-metrics) | Air-gapped dashboard for IBM Software Hub and watsonx: license metering, entitlements, sizing |
+| [watsonx-chatwithdocs](https://github.com/aseelert/watsonx-chatwithdocs) | Chat with your documents on watsonx.ai (Streamlit, RAG) |
 
-#### At home
+#### Tools
 
-[Home Assistant SmartGas MQTT auto-discovery](https://github.com/aseelert/homeassistant-smartgas-mqtt-autodiscovery) ·
-[SMA, BYD and Tibber automation](https://github.com/aseelert/sma-byd-tibber-automation)
+| Project | What it is |
+|---|---|
+| [**Bublex**](https://github.com/aseelert/bublex) | Local-first notes for people who look after customer accounts, with a local LLM and an MCP server ([docs](https://aseelert.github.io/bublex/)) |
+| [homeassistant-smartgas-mqtt-autodiscovery](https://github.com/aseelert/homeassistant-smartgas-mqtt-autodiscovery) | Home Assistant MQTT auto-discovery for the Smartnetz Gasreader 5 |
 
 #### Contribution stats
 
