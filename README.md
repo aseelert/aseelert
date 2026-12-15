@@ -18,16 +18,6 @@ account, the people and the open deals, and keep track of what still has to be d
   </picture>
 </a>
 
-- **Notes that stay connected:** accounts, people, files, links and a lineage of related notes
-- **Activities and promises:** the commitments in a note become tasks with one click; today, overdue and quiet accounts at a glance
-- **Pipeline review:** every opportunity on one board, with a weekly walk through the stale ones
-- **AI that stays local:** summaries, rewrites and an assistant on every page, on Ollama
-- **Integrations:** an MCP server for Claude and other AI clients, e-mail and calendar import, voice notes, REST API
-
-```bash
-brew tap aseelert/bublex https://github.com/aseelert/bublex.git
-brew install bublex && bublex start        # then open http://localhost:5173
-```
 
 **[Documentation](https://aseelert.github.io/bublex/)** · [Quickstart](https://aseelert.github.io/bublex/getting-started/quickstart/) · [Repository](https://github.com/aseelert/bublex) · Apache 2.0
 
