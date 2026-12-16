@@ -23,6 +23,16 @@ account, the people and the open deals, and keep track of what still has to be d
 
 ---
 
+### Mac
+
+<a href="https://github.com/aseelert/ibmas-bublex-wall"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aseelert/ibmas-bublex-wall/main/docs/images/menu-panel-dark.png"><img src="https://raw.githubusercontent.com/aseelert/ibmas-bublex-wall/main/docs/images/menu-panel.png" width="300" alt="Bublex Wall in the menu bar: three walls, two open, one signing in" align="right"></picture></a>
+
+<img src="https://raw.githubusercontent.com/aseelert/ibmas-bublex-wall/main/docs/images/logo.png" width="28" height="28" alt="" align="absmiddle">&nbsp;[**Bublex Wall**](https://github.com/aseelert/ibmas-bublex-wall) is a menu bar app for firewalls that only let you through after a sign-in on a web page. It signs in to any number of these portals, checks every minute that they are still open, and signs in again after sleep, a network change or a VPN reconnect. Passwords stay in the macOS Keychain.
+
+[Download](https://github.com/aseelert/ibmas-bublex-wall/releases/latest) · [Repository](https://github.com/aseelert/ibmas-bublex-wall) · Swift and SwiftUI, Apple Silicon, macOS 14 or later
+
+<br clear="right">
+
 ### Streaming
 
 Confluent Platform with change data capture and Flink SQL, on OpenShift or on a laptop, fed by an insurance data generator.
