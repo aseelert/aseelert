@@ -29,7 +29,7 @@ account, the people and the open deals, and keep track of what still has to be d
 
 <img src="https://raw.githubusercontent.com/aseelert/ibmas-bublex-wall/main/docs/images/logo.png" width="28" height="28" alt="" align="absmiddle">&nbsp;[**Bublex Wall**](https://github.com/aseelert/ibmas-bublex-wall) is a menu bar app for firewalls that only let you through after a sign-in on a web page. It signs in to any number of these portals, checks every minute that they are still open, and signs in again after sleep, a network change or a VPN reconnect. Passwords stay in the macOS Keychain.
 
-[Download](https://github.com/aseelert/ibmas-bublex-wall/releases/latest) · [Repository](https://github.com/aseelert/ibmas-bublex-wall) · Swift and SwiftUI, Apple Silicon, macOS 14 or later
+[Documentation](https://aseelert.github.io/ibmas-bublex-wall/) · [Download](https://github.com/aseelert/ibmas-bublex-wall/releases/latest) · [Repository](https://github.com/aseelert/ibmas-bublex-wall) · Swift and SwiftUI, Apple Silicon, macOS 14 or later
 
 <br clear="right">
 
